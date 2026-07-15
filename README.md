@@ -45,7 +45,7 @@ GND          →    GND
 
 1. **Clone ou baixe o repositório**
    ```bash
-   git clone <seu-repo-url>
+   git clone https://github.com/MarcoosDev/Monitor-de-ngulo-com-Girosc-pio-MPU6050
    cd monitor-de-angulo
    ```
 
@@ -256,7 +256,7 @@ Este projeto está disponível sob a licença MIT. Sinta-se livre para usar, mod
 
 ## Créditos
 
-**Desenvolvido por:** Marco Schwartz  
+**Desenvolvido por:** MarcoosDev
 **Versão:** 1.0  
 **Data:** 2026
 
